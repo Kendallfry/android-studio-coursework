@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Spinner App</string>
+    <string name="title">Choose your Color</string>
+    <string name="b1">Show Me</string>
+    <string name="viewText">Yellow</string>
+    <string-array name="colors">
+        <item>Yellow</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Orange</item>
+    </string-array>
+</resources>

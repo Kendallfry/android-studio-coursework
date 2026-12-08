@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Seasons App</string>
+    <string-array name="weather">
+        <item>Summer</item>
+        <item>Spring</item>
+        <item>Fall</item>
+        <item>Winter</item>
+    </string-array>
+    <string name="text1">Your Favorite Season</string>
+    <string name="content">Weather Picture</string>
+    <string name="content1">What temperature Do You Like?</string>
+    <string name="alertMessage">Here is the message</string>
+    <string name="seasonActive">Seasons Activity</string>
+</resources>

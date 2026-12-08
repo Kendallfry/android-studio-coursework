@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Second Android App</string>
+    <string name="Title">CALCULATOR</string>
+    <string name="editText1">Enter a Number</string>
+    <string name="b1">CALCULATE</string>
+    <string name="resultText">Here is the result</string>
+</resources>

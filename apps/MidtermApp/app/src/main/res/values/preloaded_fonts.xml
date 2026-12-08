@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/angkor</item>
+        <item>@font/anton</item>
+        <item>@font/bagel_fat_one</item>
+        <item>@font/bangers</item>
+        <item>@font/biorhyme_extralight</item>
+        <item>@font/concert_one</item>
+        <item>@font/tinos</item>
+    </array>
+</resources>

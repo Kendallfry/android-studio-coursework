@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Media Player</string>
+    <string name="mj">Michael Jackson - "Bad"</string>
+    <string name="dot">Kendrick Lamar - "Money Trees"</string>
+    <string name="sza">Sza - "Love Galore"</string>
+    <string name="title">Splash"</string>
+</resources>

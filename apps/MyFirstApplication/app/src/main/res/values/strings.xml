@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My First Application</string>
+    <string name="my_name1">Nipsey Hussle</string>
+    <string name="my_name2">Malcolm X</string>
+    <string name="my_name3">Tupac Shakur</string>
+    <string name="my_name4">Paramahansa Yogananda</string>
+    <string name="button_1">Nipsey Wiki</string>
+    <string name="button_2">Malcolm Wiki</string>
+    <string name="button_3">Tupac Wiki</string>
+    <string name="button_4">Paramahansa Wiki</string>
+
+
+</resources>

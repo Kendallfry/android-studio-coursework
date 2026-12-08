@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Midterm App</string>
+    <string-array name="math">
+        <item>Multiplication</item>
+        <item>Division</item>
+        <item>Subtraction</item>
+        <item>Addition</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lab 3 Travel App</string>
+    <string name="bHome">Back to Home</string>
+    <string name="t1">Travel Expenses</string>
+    <string name="t2">Travel Expenses (From Chicago)</string>
+    <string name="b1">Calculate</string>
+    <string name="place">Washington DC</string>
+    <string name="mpg">Miles per Gallons</string>
+    <string name="gasCost">Gasoline Cost</string>
+    <string-array name="destinations">
+        <item>Washington DC</item>
+        <item>Miami</item>
+        <item>New York</item>
+        <item>Los Angeles</item>
+    </string-array>
+</resources>

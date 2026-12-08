@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Lab 2 Ingredients App</string>
+    <string name="ingredient_text">Mexican Elote in a Cup!</string>
+    <string name="b1">Go To Recipe</string>
+    <string name="b2">Go To Instructions</string>
+    <string name="b3">Go To Home Page</string>
+    <string name="ingredients">
+       ▢ 1 cup water
+</string>
+    <string name="ingredients1">
+▢2 tablespoons sugar</string>
+    <string name="ingredients2">
+▢1 pound frozen whole-kernel corn
+</string>
+    <string name="ingredients3">
+▢¼ cup mayonnaise
+</string>
+    <string name="ingredients4">
+▢¼ cup sour cream
+</string>
+    <string name="ingredients5">
+▢½ teaspoon sriracha, or to taste
+</string>
+    <string name="ingredients6">
+▢kosher salt, to taste
+</string>
+    <string name="ingredients7">
+▢lime salt, to taste (optional)
+    </string>
+    <string name="ingredients8">
+Toppings</string>
+    <string name="ingredients9">
+▢½ cup crumbled cotija cheese or queso fresco
+</string>
+    <string name="ingredients10">
+▢¼ cup cilantro
+</string>
+    <string name="ingredients11">
+▢chili powder
+</string>
+    <string name="ingredients12">
+▢1 lime wedges</string>
+    <string name="ingredients13">
+Ingredients</string>
+
+    <string name="instructions6">
+    Instructions</string>
+
+    <string name="instructions">
+       1. In a medium saucepan over high, bring water and sugar to a boil.
+        When water is boiling, add corn and cover with a lid.
+        Simmer corn for 3-5 minutes or until corn is cooked through and tender.</string>
+
+    <string name="instructions1">
+    2. While corn is simmering, combine mayonnaise, sour cream,
+        sriracha, salt, and lime salt in a small bowl.</string>
+
+    <string name="instructions2">
+    3. When corn is done cooking, drain well and return to pan.
+        Allow to cool for about 3 minutes.</string>
+
+    <string name="instructions3">
+    4. Add sriracha-mayo mixture to the corn and stir until well combined.</string>
+
+    <string name="instructions4">
+    5. Divide corn into 4 individual cups.</string>
+
+    <string name="instructions5">
+    6. Top with cheese or queso fresco, cilantro, a dash of chili powder,
+        and a lime wedge. Serve immediately. </string>
+
+    <string name="contentDescription">
+    Elote Corn in a Cup </string>
+</resources>
